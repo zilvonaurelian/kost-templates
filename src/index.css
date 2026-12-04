@@ -1,0 +1,252 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-brand-accent: #6366F1;
+  --color-brand-accent-soft: #EEF2FF;
+  --color-brand-accent-hover: #4F46E5;
+
+  --color-avail-open: #16A34A;
+  --color-avail-open-bg: #DCFCE7;
+  --color-avail-open-text: #166534;
+  --color-avail-locked: #D97706;
+  --color-avail-locked-bg: #FEF3C7;
+  --color-avail-locked-text: #92400E;
+  --color-avail-occupied: #4F46E5;
+  --color-avail-occupied-bg: #EEF2FF;
+  --color-avail-occupied-text: #3730A3;
+  --color-avail-conflict: #DC2626;
+  --color-avail-conflict-bg: #FEE2E2;
+  --color-avail-conflict-text: #991B1B;
+
+  --color-status-pending: #D97706;
+  --color-status-pending-bg: #FEF3C7;
+  --color-status-pending-text: #92400E;
+  --color-status-dp: #2563EB;
+  --color-status-dp-bg: #DBEAFE;
+  --color-status-dp-text: #1E40AF;
+  --color-status-paid: #16A34A;
+  --color-status-paid-bg: #DCFCE7;
+  --color-status-paid-text: #166534;
+  --color-status-checkin: #4F46E5;
+  --color-status-checkin-bg: #EEF2FF;
+  --color-status-checkin-text: #3730A3;
+  --color-status-done: #52525B;
+  --color-status-done-bg: #F4F4F5;
+  --color-status-done-text: #3F3F46;
+  --color-status-cancelled: #DC2626;
+  --color-status-cancelled-text: #B91C1C;
+  --color-status-expired: #71717A;
+  --color-status-expired-text: #52525B;
+
+  --color-light-primary: #4F46E5;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #EEF2FF;
+  --color-light-on-primary-container: #312E81;
+  --color-light-secondary: #18181B;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-surface: #FAFAFA;
+  --color-light-surface-admin: #F7F7F8;
+  --color-light-surface-panel: #FFFFFF;
+  --color-light-surface-subtle: #F4F4F5;
+  --color-light-on-surface: #18181B;
+  --color-light-on-surface-muted: #52525B;
+  --color-light-outline: #E4E4E7;
+  --color-light-outline-strong: #D4D4D8;
+  --color-light-error: #DC2626;
+  --color-light-on-error: #FFFFFF;
+
+  --color-dark-primary: #6366F1;
+  --color-dark-on-primary: #070707;
+  --color-dark-primary-container: #1E1B4B;
+  --color-dark-on-primary-container: #E0E7FF;
+  --color-dark-secondary: #FAFAFA;
+  --color-dark-on-secondary: #09090B;
+  --color-dark-surface: #09090B;
+  --color-dark-surface-admin: #09090B;
+  --color-dark-surface-panel: #111114;
+  --color-dark-surface-subtle: #18181B;
+  --color-dark-on-surface: #FAFAFA;
+  --color-dark-on-surface-muted: #A1A1AA;
+  --color-dark-outline: #27272A;
+  --color-dark-outline-strong: #3F3F46;
+  --color-dark-error: #EF4444;
+  --color-dark-on-error: #1C1C1C;
+
+  --font-display: "Geist", ui-sans-serif, system-ui, sans-serif;
+  --font-headline: "Geist", ui-sans-serif, system-ui, sans-serif;
+  --font-title: "Geist", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Geist", ui-sans-serif, system-ui, sans-serif;
+  --font-label: "Geist", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --radius-sm: 6px;
+  --radius-DEFAULT: 8px;
+  --radius-md: 12px;
+
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  --spacing-2xl: 48px;
+  --spacing-3xl: 64px;
+}
+
+@utility text-display-lg {
+  font-size: 44px;
+  line-height: 48px;
+  letter-spacing: -0.03em;
+  font-weight: 600;
+}
+
+@utility text-display-lg-mobile {
+  font-size: 32px;
+  line-height: 36px;
+  letter-spacing: -0.025em;
+  font-weight: 600;
+}
+
+@utility text-headline-lg {
+  font-size: 28px;
+  line-height: 34px;
+  letter-spacing: -0.02em;
+  font-weight: 600;
+}
+
+@utility text-headline-md {
+  font-size: 20px;
+  line-height: 28px;
+  letter-spacing: -0.015em;
+  font-weight: 600;
+}
+
+@utility text-title-md {
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: -0.01em;
+  font-weight: 600;
+}
+
+@utility text-body-md {
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 0px;
+  font-weight: 400;
+}
+
+@utility text-body-sm {
+  font-size: 13px;
+  line-height: 18px;
+  letter-spacing: 0px;
+  font-weight: 400;
+}
+
+@utility text-label-lg {
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: -0.005em;
+  font-weight: 500;
+}
+
+@utility text-label-sm {
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0.02em;
+  font-weight: 500;
+}
+
+@utility text-mono-md {
+  font-size: 13px;
+  line-height: 18px;
+  letter-spacing: 0px;
+  font-weight: 500;
+}
+
+@utility text-mono-sm {
+  font-size: 11px;
+  line-height: 16px;
+  letter-spacing: 0.03em;
+  font-weight: 500;
+}
+
+.hero-glow {
+  background: radial-gradient(
+    ellipse 75% 45% at 50% 0%,
+    rgba(99, 102, 241, 0.16) 0%,
+    rgba(99, 102, 241, 0.04) 45%,
+    transparent 75%
+  );
+}
+
+.cta-glow {
+  background: radial-gradient(
+    ellipse 60% 70% at 50% 50%,
+    rgba(99, 102, 241, 0.14) 0%,
+    transparent 70%
+  );
+}
+
+.hero-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse 80% 70% at 50% 25%, #000 30%, transparent 80%);
+  -webkit-mask-image: radial-gradient(ellipse 80% 70% at 50% 25%, #000 30%, transparent 80%);
+}
+
+.bg-hatched-amber-dark {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(217, 119, 6, 0.14),
+    rgba(217, 119, 6, 0.14) 5px,
+    rgba(217, 119, 6, 0.28) 5px,
+    rgba(217, 119, 6, 0.28) 10px
+  );
+}
+
+.mockup-perspective {
+  transform: perspective(1600px) rotateX(3deg);
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+@keyframes floatReverse {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(4px);
+  }
+}
+
+.drift-a {
+  animation: floatSlow 6s ease-in-out infinite;
+}
+
+.drift-b {
+  animation: floatReverse 7.5s ease-in-out infinite;
+}
+
+.drift-c {
+  animation: floatSlow 8.5s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .drift-a,
+  .drift-b,
+  .drift-c {
+    animation: none;
+  }
+  .mockup-perspective {
+    transform: none;
+  }
+}

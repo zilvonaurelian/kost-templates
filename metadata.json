@@ -1,0 +1,6 @@
+{
+  "name": "Kost Griya Nusantara",
+  "description": "Hunian modern di Kemang Timur, Jakarta Selatan dengan pemesanan kamar online, kunci slot otomatis, dan e-ticket check-in.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
